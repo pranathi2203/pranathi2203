@@ -16,13 +16,21 @@
 - ✨ Learning, growing and improving every day
 
 ### 💻 Programming Languages
-C • Python • Java
+- C
+- Python
+- Java
 
 ### 🌐 Web Development
-HTML • CSS • JavaScript • React
+- HTML
+- CSS
+- JavaScript
+- React
 
 ### 🗄️ Database & Tools
-MySQL • Git • GitHub • VS Code
+- MySQL
+- Git
+- GitHub
+- VS Code
 
 ### 📊 Currently Exploring
 - NumPy
