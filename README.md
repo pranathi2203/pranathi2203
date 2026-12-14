@@ -16,19 +16,13 @@
 - ✨ Learning, growing and improving every day
 
 ### 💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,java" />
-</p>
+C • Python • Java
 
 ### 🌐 Web Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
-</p>
+HTML • CSS • JavaScript • React
 
 ### 🗄️ Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
-</p>
+MySQL • Git • GitHub • VS Code
 
 ### 📊 Currently Exploring
 - NumPy
@@ -36,7 +30,7 @@
 - Data Science & Machine Learning
 
 ### ✨ Featured Projects
-- 📚 **AcadPulse** – Student Academic Tracker
+- **AcadPulse** – Student Academic Tracker
 
 ### 📫 Connect With Me
 - GitHub: [@pranathi2203](https://github.com/pranathi2203)
