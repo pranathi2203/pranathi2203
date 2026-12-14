@@ -20,6 +20,10 @@
 - Python
 - Java
 
+### 🧠 Core Computer Science
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+
 ### 🌐 Web Development
 - HTML
 - CSS
